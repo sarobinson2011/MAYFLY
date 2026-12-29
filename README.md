@@ -44,3 +44,7 @@ Public subset matched. TPM provenance and retirement remain unverified.
 - [Sources](docs/sources.md) links the underlying specifications, research and product documentation.
 
 This public snapshot includes the offline replay and selected public fields from the original trials. Device inventories, operator records, authorisation material, privileged host tools and raw archives remain private. There is no live retirement service or hardware test runner in this repository.
+
+## Licence
+
+MAYFLY is available under the [MIT License](LICENSE).
