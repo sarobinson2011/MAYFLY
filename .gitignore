@@ -1,0 +1,21 @@
+# Raw operator archives and local machine records stay outside this repository.
+*.zip
+*.tar*
+*.log
+*.pem
+*.key
+*.p12
+*.sqlite*
+*.db
+*.ctx
+*.priv
+*.env
+.env*
+__pycache__/
+node_modules/
+private/
+returns/
+PRE.json
+POST.json
+HANDOFF.json
+ARMED.json
